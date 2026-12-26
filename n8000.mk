@@ -5,6 +5,11 @@ $(call inherit-product, device/samsung/n80xx-common/n80xx-common.mk)
 N8000_PATH := device/samsung/n8000
 N8000_FW := $(N8000_PATH)/firmware
 
+# RIL
+PRODUCT_PACKAGES += \
+    android.hardware.radio.service-aidl.xmm6262 \
+    android.hardware.telephony.gsm.prebuilt.xml
+
 # Rootdir
 PRODUCT_COPY_FILES += \
     $(N8000_PATH)/rootdir/init.target.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.target.rc
