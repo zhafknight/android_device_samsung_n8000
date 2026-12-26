@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+
+on post-fs
+    chown radio radio /sys/devices/platform/modem/active_state
+    chmod 0664 /sys/devices/platform/modem/active_state
+    chown radio radio /sys/devices/platform/modem/cp_wake
+    chmod 0664 /sys/devices/platform/modem/cp_wake
+    chown radio radio /sys/devices/platform/modem/reset
+    chmod 0220 /sys/devices/platform/modem/reset
+    chown radio radio /sys/devices/platform/soc/12580000.usb/ehci_power
+    chmod 0664 /sys/devices/platform/soc/12580000.usb/ehci_power
+
+on post-fs-data
+    mkdir /data/vendor/xmm 0700 radio radio
+    mkdir /data/vendor/xmm/rfs 0700 radio radio

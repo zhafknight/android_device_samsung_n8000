@@ -5,6 +5,10 @@ $(call inherit-product, device/samsung/n80xx-common/n80xx-common.mk)
 N8000_PATH := device/samsung/n8000
 N8000_FW := $(N8000_PATH)/firmware
 
+# Rootdir
+PRODUCT_COPY_FILES += \
+    $(N8000_PATH)/rootdir/init.target.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.target.rc
+
 # Firmware
 PRODUCT_COPY_FILES += \
     $(N8000_FW)/brcm/BCM4334B0.samsung,n8000.hcd:$(TARGET_COPY_OUT_VENDOR)/firmware/brcm/BCM4334B0.samsung,n8000.hcd \
