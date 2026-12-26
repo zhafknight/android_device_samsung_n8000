@@ -4,3 +4,7 @@ $(call inherit-product, device/samsung/n80xx-common/n80xx-common.mk)
 
 N8000_PATH := device/samsung/n8000
 N8000_FW := $(N8000_PATH)/firmware
+
+# Firmware
+PRODUCT_COPY_FILES += \
+    $(N8000_FW)/brcm/brcmfmac4334-sdio.samsung,n8000.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/brcm/brcmfmac4334-sdio.samsung,n8000.txt
