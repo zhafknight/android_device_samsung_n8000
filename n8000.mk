@@ -7,4 +7,5 @@ N8000_FW := $(N8000_PATH)/firmware
 
 # Firmware
 PRODUCT_COPY_FILES += \
+    $(N8000_FW)/brcm/BCM4334B0.samsung,n8000.hcd:$(TARGET_COPY_OUT_VENDOR)/firmware/brcm/BCM4334B0.samsung,n8000.hcd \
     $(N8000_FW)/brcm/brcmfmac4334-sdio.samsung,n8000.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/brcm/brcmfmac4334-sdio.samsung,n8000.txt
