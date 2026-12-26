@@ -5,6 +5,9 @@ $(call inherit-product, device/samsung/n80xx-common/n80xx-common.mk)
 N8000_PATH := device/samsung/n8000
 N8000_FW := $(N8000_PATH)/firmware
 
+# Overlays
+DEVICE_PACKAGE_OVERLAYS += $(N8000_PATH)/overlay
+
 # RIL
 PRODUCT_PACKAGES += \
     android.hardware.radio.service-aidl.xmm6262 \
