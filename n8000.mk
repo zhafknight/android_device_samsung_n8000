@@ -8,6 +8,9 @@ N8000_FW := $(N8000_PATH)/firmware
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += $(N8000_PATH)/overlay
 
+PRODUCT_PACKAGES += \
+    FrameworkResOverlayN8000
+
 # RIL
 PRODUCT_PACKAGES += \
     android.hardware.radio.service-aidl.xmm6262 \

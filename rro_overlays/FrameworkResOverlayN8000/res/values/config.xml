@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_voice_capable">true</bool>
+    <bool name="config_sms_capable">true</bool>
+
+    <!-- XMM6262 modem sits on the internal HSIC bus (EHCI, bus 1) -->
+    <string-array name="config_usbHostDenylist" translatable="false">
+        <item>/dev/bus/usb/001</item>
+    </string-array>
+</resources>

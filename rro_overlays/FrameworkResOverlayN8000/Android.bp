@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+
+runtime_resource_overlay {
+    name: "FrameworkResOverlayN8000",
+    theme: "FrameworkResOverlayN8000",
+    sdk_version: "current",
+    vendor: true,
+}
